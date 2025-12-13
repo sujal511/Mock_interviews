@@ -20,6 +20,18 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Firebase Configuration
+
+This project uses Firebase for authentication and data storage. To run the application properly, you need to configure Firebase credentials:
+
+1. Create a `.env.local` file in the root directory (copy from `.env.example`)
+2. Fill in your Firebase Admin SDK credentials:
+   - `REACT_APP_PROJECT_ID`: Your Firebase project ID
+   - `REACT_APP_PROJECT_EMAIL`: Your Firebase service account email
+   - `REACT_APP_PROJECT_PRIVATE_KEY`: Your Firebase service account private key
+
+For development, the application will run with placeholder values, but some features may not work correctly without proper credentials.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
